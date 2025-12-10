@@ -1,6 +1,7 @@
 provider "aws" {
   region = "${var.region}"
-  profile = "digit-infra-aws"
+  shared_credentials_files = ["C:/Users/karti/.aws/credentials"]
+  profile                  = "default"  # or your profile name
 }
 module "ssh_key" {
   source             = "../modules/Instance/aws-ec2"
