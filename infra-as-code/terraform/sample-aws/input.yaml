@@ -1,26 +1,26 @@
 # Replace with the name which you want to give to your EKS cluster
 # Cluster name can have only lowercase alphanumeric characters and hyphens
 # For example: "upyog-demo"
-cluster_name: "demo"
+cluster_name: "epic-upyog-demo"
 
 # Replace with ssh key name you want
-ssh_key_name: "demo-ssh-key" 
+ssh_key_name: "epic-upyog-demo-ssh-key" 
 
 # Replace with public key which you want to add in your EC2 machines # ssh key which you want to add in your EC2 machines
-public_ssh_key: "ssh-rsa zxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxy"
+public_ssh_key: "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCd/UGdhhsFnqhX3cNXCpyUN9q3G3ICG43ikZq/eNFlaIFJlOI72y1PySTktNjBtYNUWI+ptT8OThdYmKHbmLSZIdZv1yHN3CRJvE8pqM/4r2BVL542jxdNxAJCm9sJvF8BWp17Mwd6xigYiHFh/uhh1jfLbicPD5Ex8hG/tql+ttn0LhVSPewtK6dVzbO587zHTfbJ8iIM7awsclmJ5NjY5t08XM6WfYmEhsYQ8w50zwQNHmqTD5lp0ZbW9IM12509MAerMKqrIS445j6R/FHFOh+lIo/r1tQVcjYUIuGnipD6kO8bINTbXqf90oGnj+ZFAw7k+qAxFM+1UoHYGNQz rsa-key-20251207"
 
 # Name you want to give to your Database
 # DB name must contain only alphanumeric characters
-db_name: "demo"
+db_name: "epicupyogdemo"
 
 # Replace with DB username you want
 # DB user name must contain only alphanumeric characters
-db_username: "demo" 
+db_username: "epicupyogdemo" 
 
 # Replace with Domain name you want for your web applications
-domain_name: "demo.upyog.org"
+domain_name: "epicupyogdemo.upyog.org"
 
 # Replace with the name you want to give to your S3 bucket which is used to store the terraform state
-terraform_state_bucket_name: "upyog-terraform"
+terraform_state_bucket_name: "epic-upyog-terraform"
 
 
